@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de cadastramento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form action="#" method="post" class="container">
+    <table class="form-table">
+      <tr>
+        <th colspan="2" class="title">Formulário de cadastramento</th>
+      </tr>
+      <tr>
+        <td class="label">Nome:</td>
+        <td><input type="text" name="nome" class="text"></td>
+      </tr>
+      <tr>
+        <td class="label">Endereço:</td>
+        <td><input type="text" name="endereco" class="text"></td>
+      </tr>
+      <tr>
+        <td class="label">Estado:</td>
+        <td>
+          <select name="estado" class="select">
+            <option value="">Selecione</option>
+            <option value="PB" selected>Paraíba</option>
+            <option value="PE">Pernambuco</option>
+            <option value="RN">Rio Grande do Norte</option>
+            <option value="CE">Ceará</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td class="label">Sexo:</td>
+        <td class="inline">
+          <label><input type="radio" name="sexo" value="M"> Masculino</label>
+          <span class="sep">-</span>
+          <label><input type="radio" name="sexo" value="F"> Feminino</label>
+        </td>
+      </tr>
+      <tr>
+        <td class="label">Matérias preferidas:</td>
+        <td class="inline">
+          <label><input type="checkbox" name="materias" value="portugues"> Português</label>
+          <span class="sep">-</span>
+          <label><input type="checkbox" name="materias" value="java"> Java</label>
+          <span class="sep">-</span>
+          <label><input type="checkbox" name="materias" value="matematica"> Matemática</label>
+          <span class="sep">-</span>
+          <label><input type="checkbox" name="materias" value="php"> PHP</label>
+        </td>
+      </tr>
+      <tr>
+        <td class="label">Resumo de suas habilidades:</td>
+        <td><textarea name="resumo" rows="5" class="text"></textarea></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td><button type="submit" class="btn">Enviar!</button></td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>

@@ -1,0 +1,23 @@
+.caixa {
+    width: 220px;
+    height: 120px;
+    margin: 10px 0 10px 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #2d3a2f;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid rgba(0,0,0,.1);
+}
+.caixa:nth-child(1) {
+    background-color: rgba(52, 168, 83, 1);
+}
+.caixa:nth-child(2) {
+    background-color: rgba(52, 168, 83, 0.6);
+}
+.caixa:nth-child(3) {
+    background-color: rgba(52, 168, 83, 0.3);
+}
+.caixa:nth-child(4) {
+    background-color: rgba(52, 168, 83, 0.1);
+}
